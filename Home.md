@@ -1,19 +1,19 @@
-Welcome to the E-Downloader wiki!
+Welcome to the Mariposa wiki!
 <img src = "https://cdn.iconscout.com/icon/free/png-64/download-1851078-1569228.png" alt="downloader jpg" width=10% align="right"/>
 
-# Epidemic Sound Downloader CLI
-A quick and easy CLI (currently) downloader for Epidemic Sound based in python.\
-*Make sure to have a license when using this music anywhere!*\
+# Mariposa
+A quick and easy CLI (currently) downloader for many sound platforms based in python.\
+*Make sure to have a license when using Epidemic music anywhere, or Copyright permission!*\
 [Epidemic Sound](https://www.epidemicsound.com)
 
-![Python](https://img.shields.io/badge/-Made%20in%20Python-eb5234?logo=python&logoColor=fff) ![](https://visitor-badge.glitch.me/badge?page_id=aarushx,e-downloader) 
+![Python](https://img.shields.io/badge/-Made%20in%20Python-eb5234?logo=python&logoColor=fff) ![](https://visitor-badge.glitch.me/badge?page_id=aarushx,mariposa) 
 ## Installation 
 <img src="http://mobileimages.lowes.com/productimages/36dee6f7-6acd-42a9-bb5d-f994138ea37e/04938596.jpg" alt="A hammer" width="15%" align="right" left="20px"></img>
 ***Make sure to use python 3.10+***
 Download and unzip zip file into a folder.
 Then, navigate to that directory and run:
 ```python
-pip install -r requirements.txt
+pip3 install -r requirements.txt
 ```
 
 Run **downloader.py**!
@@ -23,7 +23,7 @@ Sets the project up, downloads files, and imports metadata
 ```bash 
 run
 ```
-*Aliase*: rn, r
+*Aliases*: rn, r
 
 **Name:**
 Name the folder identifier that the folder is named
@@ -109,8 +109,11 @@ bpm (bpm min) (bpm max)
 *Aliases*: speed, beats, b
 
 ## Information
+
 <img src= "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Messagebox_info.svg/1200px-Messagebox_info.svg.png" align="right" width="13%"/>
+
 ### Get information in CLI
+
 Print genres
 ```bash 
 genres
